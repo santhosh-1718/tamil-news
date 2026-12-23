@@ -1,6 +1,49 @@
 {
  "date": "2026-12-23",
- "checked_at": "2026-12-23T07:06:06+05:30",
+ "checked_at": "2026-12-23T13:57:41+05:30",
  "source": "Tamil OneIndia",
- "items": []
+ "items": [
+  {
+   "tamil": "அவர்களுக்கு இனி எங்கள் உதவி தேவைப்படாது! இஸ்ரேலை கை கழுவிய டொனால்ட் டிரம்ப்!",
+   "english": "They don't need our help anymore!",
+   "link": "https://tamil.oneindia.com/news/international/trump-says-israel-no-longer-needs-us-aid-a-shift-in-the-decades-old-alliance-855651.html",
+   "time": "2026-12-23T13:15:06+05:30",
+   "date": "2026-12-23"
+  },
+  {
+   "tamil": "ஒரே வீட்டில் 9 தொழிலாளர்கள் மர்மச்சாவு.. குளிர்காய வைத்திருந்த ஜெனரேட்டரே உயிரை பறித்ததா? சோகம்",
+   "english": "In the same house, nine housemates were murdered, and the generator with the refrigerator was the only one to die.",
+   "link": "https://tamil.oneindia.com/news/india/9-workers-found-dead-suspected-way-at-odish-rented-home-855631.html",
+   "time": "2026-12-23T12:27:15+05:30",
+   "date": "2026-12-23"
+  },
+  {
+   "tamil": "மதம் மாறினாலும் சமூகச் சூழல் மாறாது.. நியாயமான உரிமைகள் அபகரிப்பதை ஏற்க முடியாது.. பீட்டர் அல்போன்ஸ்",
+   "english": "Change of religion does not change the social environment, and it is not acceptable to be deprived of legitimate rights, Peter Alphonse.",
+   "link": "https://tamil.oneindia.com/news/tamilnadu/congress-peter-alphonse-hits-out-at-hc-verdict-says-conversion-doesnt-erase-social-backwardness-855617.html",
+   "time": "2026-12-23T11:55:47+05:30",
+   "date": "2026-12-23"
+  },
+  {
+   "tamil": "வங்கதேசத்துக்குள் நுழைய கூடாது.. எல்லையிலேயே திருப்பி அனுப்பப்பட்ட ஷேக் ஹசீனா! என்ன நடந்தது?",
+   "english": "What happened to Sheikh Hasina, who was sent back to Bangladesh at the border?",
+   "link": "https://tamil.oneindia.com/news/international/sheikh-hasina-attempted-to-re-enter-bangladesh-but-turned-back-at-border-say-pm-tarique-rahmans-ai-855559.html",
+   "time": "2026-12-23T09:52:49+05:30",
+   "date": "2026-12-23"
+  },
+  {
+   "tamil": "பெண் நிர்வாகியிடம் அத்துமீறல்.. வீடியோ காலில் ஆபாசம்! திமுக புள்ளியின் பதவியைப் பறித்த தலைமை!",
+   "english": "Violation of female executive, pornography on video leg, the head of the DMCA stripped of his position.",
+   "link": "https://tamil.oneindia.com/news/tamilnadu/dmk-removes-tenkasi-south-district-in-charge-jayapalan-after-obscene-video-call-goes-viral-855523.html",
+   "time": "2026-12-23T07:54:17+05:30",
+   "date": "2026-12-23"
+  },
+  {
+   "tamil": "புது வரலாறு படைத்த SpaceX! முதல்முறையாக முழு ராக்கெட்டையும் வெற்றிகரமாக ஏவுதளத்தில் தரையிறக்கி சாதனை",
+   "english": "For the first time, SpaceX has successfully landed an entire rocket on a launch pad.",
+   "link": "https://tamil.oneindia.com/news/international/spacex-makes-history-with-first-ever-full-recovery-of-starship-orbital-launch-vehicle-855519.html",
+   "time": "2026-12-23T07:24:47+05:30",
+   "date": "2026-12-23"
+  }
+ ]
 }
