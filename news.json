@@ -1,6 +1,14 @@
 {
  "date": "2027-01-01",
- "checked_at": "2027-01-01T04:18:55+05:30",
+ "checked_at": "2027-01-01T09:05:31+05:30",
  "source": "Tamil OneIndia",
- "items": []
+ "items": [
+  {
+   "tamil": "ஜம்மு காஷ்மீரில்.. ராணுவ முகாமில் பனிச்சரிவு! பலி எண்ணிக்கை 65ஆக உயர்வு!",
+   "english": "In Jammu and Kashmir, the death toll has risen to 65.",
+   "link": "https://tamil.oneindia.com/news/india/avalanche-buries-village-in-jammu-and-kashmirs-gurez-valley-death-toll-rises-to-65-857887.html",
+   "time": "2027-01-01T06:55:46+05:30",
+   "date": "2027-01-01"
+  }
+ ]
 }
